@@ -1,20 +1,20 @@
 {
-  "name": "yoyo_migrations",
-  "package": "yoyo-migrations",
-  "version": "1.0.0",
-  "title": "مكتبة yoyo_migrations — مكتبة yoyo للغة APL للغة APL",
-  "description": "مكتبة yoyo للغة APL. كلمات عربية للغة APL تلف حزمة yoyo.",
-  "entry": "yoyo_migrations_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "yoyo-migrations"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "yoyo_migrations"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-yoyo_migrations"
+ "name": "yoyo_migrations",
+ "package": "yoyo-migrations",
+ "version": "1.0.0",
+ "title": "مكتبة yoyo_migrations للغة APL",
+ "description": "مكتبة yoyo للغة APL. كلمات عربية للغة APL تلف حزمة yoyo.",
+ "entry": "yoyo_migrations_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "yoyo-migrations"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "yoyo_migrations"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-yoyo_migrations"
 }
