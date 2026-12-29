@@ -1,3 +1,5 @@
+Last updated: 2026-12-04
+
 # مكتبة yoyo_migrations للغة APL
 
 مكتبة yoyo للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `yoyo`.
